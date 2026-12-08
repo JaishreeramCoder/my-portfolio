@@ -215,6 +215,7 @@ export default function Experience() {
                     <TechPill>PyTorch</TechPill>
                     <TechPill>MLFlow</TechPill>
                     <TechPill>GitHub Actions</TechPill>
+                    <TechPill>AWS</TechPill>
                   </div>
                 </div>
               </article>
@@ -279,7 +280,7 @@ export default function Experience() {
                     Worked on the backend of a Python (aiogram) Telegram bot for sports betting, serving live match events and odds sourced from the Bet365 API
                   </Bullet>
                   <Bullet>
-                    Implemented in-memory caching of Bet365 API responses to reduce redundant API calls and speed up responses to users
+                    Implemented a Redis caching layer for Bet365 API responses, eliminating redundant external API calls and speeding up responses to users
                   </Bullet>
                 </ul>
                   <div className="font-medium text-sm text-slate-700 mt-3 mb-2">Technologies:</div>
@@ -288,7 +289,7 @@ export default function Experience() {
                     <TechPill>Aiogram</TechPill>
                     <TechPill>TON SDK</TechPill>
                     <TechPill>JavaScript</TechPill>
-                    <TechPill>AWS</TechPill>
+                    <TechPill>Redis</TechPill>
                   </div>
                 </div>
               </article>
