@@ -177,11 +177,10 @@ export default function Experience() {
                     </Bullet>
                     <Bullet>
                       Built an XGBoost-based account-breaking module that disaggregates HCO-level sales into HCP-level
-                      sales (R&sup2; score of <span className="font-medium">81%</span>), enabling HCP-level targeting in the
-                      NBA solution
+                      sales (MAPE of 18%), enabling HCP-level targeting in the NBA solution
                     </Bullet>
                     <Bullet>
-                      Developed a weekly HCP promotion channel allocation module using PyTorch Transformer, Genetic
+                      Developed a weekly HCP promotion channel allocation module using PyTorch Transformer (R&sup2; score of <span className="font-medium">85%</span>), Genetic
                       Algorithm, and Linear Programming (PuLP) to maximize predicted sales lift under rep capacity and
                       business-rule constraints
                     </Bullet>
