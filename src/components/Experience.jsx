@@ -180,9 +180,7 @@ export default function Experience() {
                       sales (MAPE of 18%), enabling HCP-level targeting in the NBA solution
                     </Bullet>
                     <Bullet>
-                      Developed a weekly HCP promotion channel allocation module using PyTorch Transformer (R&sup2; score of <span className="font-medium">85%</span>), Genetic
-                      Algorithm, and Linear Programming (PuLP) to maximize predicted sales lift under rep capacity and
-                      business-rule constraints
+                      Developed a weekly HCP promotion channel allocation module using a 3-layer PyTorch TransformerEncoder, Genetic Algorithm, and Linear Programming (PuLP) across 26-week promotional sequences to maximize predicted sales lift under rep capacity and business-rule constraints
                     </Bullet>
                     <Bullet>
                       Contributed to the NBA SDK framework by identifying and resolving key issues in Databricks workflows
