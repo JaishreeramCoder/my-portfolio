@@ -192,6 +192,9 @@ export default function Experience() {
                       workflows via AWS EventBridge to generate personalized rep messages
                     </Bullet>
                     <Bullet>
+                      Built the downstream GenAI pipeline using asynchronous LLM requests to avoid sequential bottlenecks, and designed an evaluation framework combining rule-based checks with a Claude Sonnet-based LLM-as-a-judge
+                    </Bullet>
+                    <Bullet>
                       Reduced the overall runtime cost of the US Trodelvy NBA workflow by{" "}
                       <span className="font-medium">20%</span> by optimizing PySpark queries, implementing smart caching,
                       and refactoring code structure
