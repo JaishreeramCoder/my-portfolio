@@ -166,7 +166,7 @@ export default function Experience() {
                   <div className="font-semibold">NBA Recommendation System:</div>
                   <ul role="list" className="space-y-3 pl-0 list-none">
                     <Bullet>
-                      Led the data science workstream for Gilead&rsquo;s Japan Next Best Action (NBA) solution, serving as
+                      Led the data science workstream for a top-10 global pharma client’s Japan Next Best Action (NBA) solution, serving as
                       primary client-facing POC for Japan and US stakeholders while coordinating with data warehousing,
                       MLOps, and execution engine teams, driving ~<span className="font-medium">$100K</span> sales lift across{" "}
                       <span className="font-medium">10K+</span> HCPs
@@ -195,7 +195,7 @@ export default function Experience() {
                       Built the downstream GenAI pipeline using asynchronous LLM requests to avoid sequential bottlenecks, and designed an evaluation framework combining rule-based checks with a Claude Sonnet-based LLM-as-a-judge
                     </Bullet>
                     <Bullet>
-                      Reduced the overall runtime cost of the US Trodelvy NBA workflow by{" "}
+                      Reduced the overall runtime cost of a flagship US oncology brand’s NBA workflow by{" "}
                       <span className="font-medium">20%</span> by optimizing PySpark queries, implementing smart caching,
                       and refactoring code structure
                     </Bullet>
